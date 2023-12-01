@@ -1,6 +1,4 @@
-# Scanning the Tree
-
-This section outlines how to scan the Christmas tree for the `led-points.csv` file which lists the physical coordinates of the LED bulbs on a 2D plane. The code for this will be in the `christmas` repo.
+The tree scanning code is the core foundation of this project. The whole idea is to give people a 2D image to draw onto the tree rather than having to guess where the LEDs are. This page outlines how to scan the Christmas tree for the `led-points.csv` file which lists the physical coordinates of the LED bulbs on a 2D plane. The code for this will be in the `christmas` repo.
 
 ## Requirements
 
