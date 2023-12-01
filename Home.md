@@ -2,7 +2,7 @@ This repository contains part of the code for ACM at CSUF's [Blinking Lights](ht
 
 In this event, people will be writing small Python/JavaScript programs that control the LED lights on a Christmas tree. The positions of these LEDs are scanned before the event begins by recording a video of the tree and processing it (see [Scanning the Tree](#scanning-the-tree)).
 
-This idea was inspired by Stand-Up Maths' idea of having a Christmas tree with 500 reprogrammable LEDs and using them for visualizations. You can see the video [here](https://www.youtube.com/watch?v=TvlpIojusBE). This project is quite a step down from that: instead of using a 3D plane, it limits itself to the 2D plane so that people have an easier time programming for it.
+This idea was inspired by Stand-Up Maths' [video](https://www.youtube.com/watch?v=TvlpIojusBE) of having a Christmas tree with 500 reprogrammable LEDs and using them for visualizations. This project is quite a step down from that: instead of using a 3D plane, it limits itself to the 2D plane so that people have an easier time programming for it.
 
 # Repositories
 
