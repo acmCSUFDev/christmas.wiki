@@ -16,6 +16,9 @@ You may see examples of how they're used here:
 - [`christmas-js-example`](https://github.com/acmCSUFDev/christmas-js-example) contains an example of using `christmas-client-js`.
 - [`christmas-py-example`](https://github.com/acmCSUFDev/christmas-py-example) contains an example of using `christmas-client-py`.
 
+> [!IMPORTANT]
+> **You must follow the instructions listed in each repository's README page!**
+
 # Basics
 
 > [!NOTE]
