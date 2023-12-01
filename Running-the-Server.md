@@ -36,4 +36,11 @@ You will be greeted with a log message:
 03:11:51 AM INF starting HTTP server addr=:9001
 ```
 
-Go to your web browser and head to [localhost:9001](http://localhost:9001). You will see a canvas listing all the LED points on the tree (colored white by default) as well as a console at the bottom. The console will contain the `ws://...` link. This is what you want to use to connect to the server.
+Then, go to your web browser and head to [localhost:9001](http://localhost:9001). You will see a page that looks like the one below. The console will contain the `ws://...` link. This is what you want to use to connect to the server.
+
+<p align="center">
+<img alt="Screenshot of the testing interface" src="https://github.com/acmCSUFDev/christmas/assets/8463786/23ce48a2-6050-474d-8da8-68f047358224" height="600">
+</p>
+
+
+
