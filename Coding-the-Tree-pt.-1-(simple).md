@@ -2,7 +2,7 @@ This is the page to read if you're here to participate in the Blinking Lights.
 
 > [!NOTE]
 > In order to keep things simple, this page will only be covering how to interact with the tree using images. For how to interact with the LEDs 
-> themselves, see [[Coding the Tree (advanced)]].
+> themselves, see [[Coding the Tree pt. 2 (advanced)]].
 
 # Quick Start
 
