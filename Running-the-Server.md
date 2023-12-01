@@ -12,7 +12,7 @@ This section is for `christmasd-test`, the testing server that everyone can conn
 
 ## Requirements
 
-You will need `Go` and the `christmas` repository cloned. Ideally, your directory structure should look like this:
+You will need Go 1.21+ and the `christmas` repository cloned. Ideally, your directory structure should look like this:
 
 ```
 .
