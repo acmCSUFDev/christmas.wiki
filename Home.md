@@ -40,3 +40,10 @@ The 4 LEDs' data line can safely be chained together and plugged into the Raspbe
 # Software
 
 All code in this repository (and others) are developed within a Nix shell. It is strongly recommended that you also use the supplied Nix shell for at least `christmas` and `christmasd` due to the number of dependencies that it requires.
+
+# Architecture
+
+> [!NOTE]
+> Image not displaying properly? Check [blink.acmcsuf.com#architecture](https://blink.acmcsuf.com#architecture).
+
+<img alt="Architecture Diagram" src="https://blink.acmcsuf.com/assets/ACM%20Christmas%20Diagram.webp" height="500">
