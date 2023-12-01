@@ -3,9 +3,15 @@ The tree scanning code is the core foundation of this project. The whole idea is
 ## Requirements
 
 - Any video camera. I used my Pixel 6a recording at 60fps.
-- The setup with the `worm` program loaded in. Prefer 200ms for the delay.
+- The setup with the `rpi-worm` program loaded in.
+  - Prefer 200ms for the delay.
+  - Make sure the number of LEDs match up. Check `--help` for more information.
 
 ## Steps
+
+### Building the tools
+
+Run `make`. This will compile all tools and, if you're already in the Nix shell, put those tools into `$PATH`, which is important for the instructions underneath.
 
 ### Recording the video
 
