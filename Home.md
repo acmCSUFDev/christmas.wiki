@@ -4,6 +4,10 @@ In this event, people will be writing small Python/JavaScript programs that cont
 
 This idea was inspired by Stand-Up Maths' [video](https://www.youtube.com/watch?v=TvlpIojusBE) of having a Christmas tree with 500 reprogrammable LEDs and using them for visualizations. This project is quite a step down from that: instead of using a 3D plane, it limits itself to the 2D plane so that people have an easier time programming for it.
 
+# Getting Started
+
+If this is your first time seeing this and want to start testing things out, head to [[Coding the Tree pt. 1 (simple)]].
+
 # Repositories
 
 - `christmas` contains code to scan the tree and process LEDs and images. It also contains wiki pages for the whole project. You are here.
