@@ -1,5 +1,8 @@
 This is the page to read if you're here to participate in the Blinking Lights.
 
+> [!IMPORTANT]
+> This guide assumes you're writing JavaScript. The Python library will look somewhat similar. Refer to the `christmas-py-example` repository for more information.
+
 > [!NOTE]
 > In order to keep things simple, this page will only be covering how to interact with the tree using images. For how to interact with the LEDs 
 > themselves, see [[Coding the Tree pt. 2 (advanced)]].
@@ -21,10 +24,9 @@ You may see examples of how they're used here:
 
 # Basics
 
-> [!NOTE]
-> This section assumes you're writing JavaScript. The Python library will look somewhat similar. Refer to the `christmas-py-example` repository for more information.
+First, a program must establish a connection to the Websocket server. For testing, you may head to [blinktest.acmcsuf.com](https://blinktest.acmcsuf.com) to obtain a simulator session that will contain a Websocket URL for experimenting. See [Testing](#testing) for more information. 
 
-First, a program must establish a connection to the Websocket server. For testing, you may head to [blinktest.acmcsuf.com](https://blinktest.acmcsuf.com) to obtain a simulator session that will contain a Websocket URL for experimenting. We'll assume this Websocket URL in a `url` variable:
+We'll assume this Websocket URL is in a `url` variable:
 
 ```js
 const url = "wss://..."; // may also be "ws://..."
@@ -67,7 +69,8 @@ canvas.draw(canvasInfo, image);
 > Have a GIF? You can use [ezgif.com/split](https://ezgif.com/split) to split your GIFs into individual frames and load them all in a `for` loop.
 > You may also choose to use a GIF library such as [gif-frames](https://www.npmjs.com/package/gif-frames) to extract frames out of the GIF and display them without relying on other tools.
 >
-> For example:
+> <details>
+> <summary>Example Snippet</summary>
 >
 > ```js
 > const canvas = new LEDCanvas("ws://...");
@@ -90,5 +93,17 @@ canvas.draw(canvasInfo, image);
 >   }
 > }, 100) // 100ms delay every frame => 10 fps
 > ```
+>
+> </details>
+
+## Testing
+
+To test your code without having access to the physical tree, you may choose to head to [blinktest.acmcsuf.com](https://blinktest.acmcsuf.com). Here, you will be greeted with a simple canvas containing all the LED points that the actual tree would have, as well as a text console containing the Websocket URL (starting with `wss://`).
+
+<p align="center">
+<img alt="Screenshot of the testing interface" src="https://github.com/acmCSUFDev/christmas/assets/8463786/f542dead-7c29-420c-97e7-e6aa7a86628e" height="500">
+</p>
+
+To start testing, click the `wss://` URL, which will copy it to your clipboard. Copy this into your `ws` variable above and run your code. You will see the changes in real time.
 
 [image.js]: https://image-js.github.io/image-js/
