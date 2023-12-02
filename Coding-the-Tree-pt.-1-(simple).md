@@ -24,10 +24,10 @@ You may see examples of how they're used here:
 > [!NOTE]
 > This section assumes you're writing JavaScript. The Python library will look somewhat similar. Refer to the `christmas-py-example` repository for more information.
 
-First, a program must establish a connection to the Websocket server. The URL for this server will begin during the event. We'll assume it's in a `url` variable:
+First, a program must establish a connection to the Websocket server. For testing, you may head to [blinktest.acmcsuf.com](https://blinktest.acmcsuf.com) to obtain a simulator session that will contain a Websocket URL for experimenting. We'll assume this Websocket URL in a `url` variable:
 
 ```js
-const url = "<url goes here...>";
+const url = "wss://..."; // may also be "ws://..."
 ```
 
 `christmas-js-example` exposes an `LEDCanvas` type that contains these methods in the order of operation:
