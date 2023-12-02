@@ -96,7 +96,7 @@ canvas.draw(canvasInfo, image);
 >
 > </details>
 
-## Testing
+# Testing
 
 To test your code without having access to the physical tree, you may choose to head to [blinktest.acmcsuf.com](https://blinktest.acmcsuf.com). Here, you will be greeted with a simple canvas containing all the LED points that the actual tree would have, as well as a text console containing the Websocket URL (starting with `wss://`).
 
