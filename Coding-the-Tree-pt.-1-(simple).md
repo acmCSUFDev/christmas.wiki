@@ -1,4 +1,4 @@
-This is the page to read if you're here to participate in the Blinking Lights.
+This is the page to read if you're participating in or planning to participate in the Blinking Lights event.
 
 > [!IMPORTANT]
 > This guide assumes you're writing JavaScript. The Python library will look somewhat similar. Refer to the `christmas-py-example` repository for more information.
