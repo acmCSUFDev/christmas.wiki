@@ -104,6 +104,6 @@ To test your code without having access to the physical tree, you may choose to 
 <img alt="Screenshot of the testing interface" src="https://github.com/acmCSUFDev/christmas/assets/8463786/f542dead-7c29-420c-97e7-e6aa7a86628e" height="500">
 </p>
 
-To start testing, click the `wss://` URL, which will copy it to your clipboard. Copy this into your `ws` variable above and run your code. You will see the changes in real time.
+To start testing, click the `wss://` URL, which will copy it to your clipboard. Copy this into your `url` variable above and run your code. You will see the changes in real time.
 
 [image.js]: https://image-js.github.io/image-js/
